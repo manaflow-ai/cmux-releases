@@ -10,7 +10,7 @@ The newest version is on the [latest release](https://github.com/manaflow-ai/cmu
 
 | System | File |
 |---|---|
-| macOS 13+, Apple silicon | `cmux-VERSION-macos-arm64.dmg` |
+| macOS 14+, Apple silicon | `cmux-VERSION-macos-arm64.dmg` |
 | Windows 10 and 11, x64 (installer, per user) | `cmux-VERSION-windows-x64-setup.exe` |
 | Windows 10 and 11, x64 (portable) | `cmux-VERSION-windows-x64-portable.zip` |
 | Debian, Ubuntu (x86_64 / arm64) | `cmux_VERSION_amd64.deb` / `cmux_VERSION_arm64.deb` |
