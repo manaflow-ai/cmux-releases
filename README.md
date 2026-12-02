@@ -25,12 +25,12 @@ Each release has a file `SHA256SUMS`. Compute the SHA-256 of your file and compa
 - Linux: `sha256sum -c SHA256SUMS --ignore-missing`
 - Windows (PowerShell): `Get-FileHash FILE -Algorithm SHA256`
 
-The Windows files have an Authenticode signature of Manaflow, Inc. The macOS app is signed and notarized by Apple.
+The Windows files have an Authenticode signature of Manaflow. The macOS app is signed with the Developer ID of Manaflow, Inc. and notarized by Apple.
 
 ## Known limits
 
 - The source is not public yet.
-- The app does not update itself. A new version shows a notice in the app with a link here.
+- The app does not update itself. Get a new version from this page.
 - The macOS app is `cmux.app`: it replaces the cmux app in /Applications. The cmux app does not update to this version.
 - No build yet for Windows on ARM64 or for Intel Macs.
 - Each release lists its own limits in its notes.
